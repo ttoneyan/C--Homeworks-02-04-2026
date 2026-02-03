@@ -1,0 +1,24 @@
+# Build folders
+bin/
+obj/
+
+# Visual Studio files
+.vs/
+*.user
+*.suo
+*.sln.docstates
+
+# Rider/VSCode
+.vscode/
+
+# OS files
+Thumbs.db
+Desktop.ini
+*.DS_Store
+
+# NuGet packages
+*.nupkg
+packages/
+
+# Logs
+*.log
